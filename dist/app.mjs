@@ -511,8 +511,8 @@ function renderHome() {
   appEl.innerHTML = `
     <section class="hero">
       <span class="hero-badge">🎪 2–8 人实时联机 · 5 大爆笑项目 · PC & 手机同玩</span>
-      <h1>胡闹运动会 · Chaos Sports</h1>
-      <p>叫上好友或拉满 AI 损友！在跨栏赛里狂扔香蕉皮、把对手怼下摇晃浮台、甩出烫手炸弹、抢爆金球、跳过高速滚木——笑到腹肌抽筋的全能派对运动会！</p>
+      <h1>派对大乱斗 · Party Sports</h1>
+      <p>叫上好友或拉满 AI 损友！在跨栏赛里狂扔香蕉皮、把对手怼下摇晃浮台、甩出烫手炸弹、抢爆金球、跳过高速滚木——笑到腹肌抽筋的实时动作派对！</p>
     </section>
 
     <div class="home-grid">
@@ -545,7 +545,7 @@ function renderHome() {
 
         <div class="divider">一个人也想嗨？</div>
         <button type="button" class="btn btn-ghost" id="btn-local-party" style="width:100%">
-          🤖 单人秒开 AI 胡闹派对（6 人混战）
+          🤖 单人秒开 AI 乱斗派对（6 人混战）
         </button>
       </section>
     </div>
@@ -1101,7 +1101,7 @@ function openRulesModal() {
 
   modalEl.innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
-      <h2 id="modal-title" style="margin:0;font-size:20px">📖 胡闹运动会项目图鉴</h2>
+      <h2 id="modal-title" style="margin:0;font-size:20px">📖 派对大乱斗项目图鉴</h2>
       <button type="button" class="btn btn-ghost btn-sm" id="modal-close">关闭</button>
     </div>
     ${listHtml}

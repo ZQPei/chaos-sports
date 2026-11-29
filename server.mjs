@@ -264,7 +264,7 @@ const isMain = process.argv[1] && new URL(import.meta.url).pathname === process.
 if (isMain) {
   const { server } = createChaosServer();
   server.listen(PORT, HOST, () => {
-    console.log(`🏆 胡闹运动会联机服务已启动:`);
+    console.log(`🏆 派对大乱斗联机服务已启动:`);
     console.log(`   本机游玩: http://127.0.0.1:${PORT}`);
     if (lanIp) {
       console.log(`   局域网联机 (手机扫码/好友访问): http://${lanIp}:${PORT}`);
