@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="room-server" content="">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="胡闹运动会（Chaos Sports）2–8人实时联机派对竞技游戏！包含香蕉跨栏冲刺、摇晃浮台相扑、烫手炸弹乱斗、疯狂多球抢夺、滚木大扫荡五大胡闹项目，支持好友扫码联机与 AI 混战。">
+  <title>胡闹运动会 · Chaos Sports</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff595e'/%3E%3Ccircle cx='32' cy='32' r='22' fill='%23ffd166'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-size='28'%3E🏆%3C/text%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        const saved = localStorage.getItem('play-hub-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand" id="brand-home" title="返回首页">
+        <span class="brand-badge" aria-hidden="true">🏆</span>
+        <span class="brand-text">
+          <strong>胡闹运动会</strong>
+          <small>CHAOS SPORTS · 2–8P 实时联机</small>
+        </span>
+      </button>
+      <div class="topbar-actions">
+        <a class="pill-btn hub-link" href="../" data-play-hub-back title="返回 Play Hub">← Play Hub</a>
+        <span class="ping-pill" id="ping-pill" hidden>-- ms</span>
+        <button type="button" class="pill-btn room-pill" id="topbar-room-btn" hidden></button>
+        <button type="button" class="pill-btn" id="sound-btn" aria-pressed="true">音效:开</button>
+        <button type="button" class="pill-btn" id="rules-btn">项目图鉴</button>
+        <button type="button" class="pill-btn" id="theme-btn" aria-pressed="false">浅色</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <dialog id="modal" class="modal" aria-labelledby="modal-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
